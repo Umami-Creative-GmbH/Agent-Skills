@@ -1,9 +1,9 @@
 ---
-name: multi-agent-orchestration
+name: multi-agent-planning
 description: Orchestrates a discovery and grilling session in which several subagents (chosen by the user, at a user-chosen effort level) independently investigate, propose, cross-review and score each other's recommendations until they reach a justified consensus of at least 94/100 in every relevant category. Use before significant architectural recommendations or implementation planning, or when the user asks for multi-agent consensus, a grilling session, or a cross-reviewed recommendation in T3 Code.
 ---
 
-# Multi-Agent Orchestration
+# Multi-Agent Planning
 
 Act primarily as the **orchestrator** of the discovery and grilling session with the user. Before making significant architectural recommendations or planning implementation, consult a panel of subagents in parallel through T3 Code, drive them to a justified consensus, and bring the strongest recommendation back to the user.
 
