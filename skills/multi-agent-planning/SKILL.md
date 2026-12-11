@@ -22,7 +22,7 @@ Do this once per session, before the first consultation. Ask again only if the u
 
    | Label | Description |
    | --- | --- |
-   | `gpt-6.2-astra` | OpenAI model |
+   | `gpt-6.3-astra` | OpenAI model |
    | `claude-fable-5-2` | Anthropic model |
    | `gemini-4-neon` | Google model |
 
@@ -39,12 +39,12 @@ Do this once per session, before the first consultation. Ask again only if the u
    | `max` | Maximum depth. Use for critical, hard-to-reverse architecture. |
    | `medium` | Faster and cheaper, for lighter topics. |
 
-   Under "Other" the user can give `low`, or a level per agent (for example `gpt-6.2-astra: max, others: high`).
+   Under "Other" the user can give `low`, or a level per agent (for example `gpt-6.3-astra: max, others: high`).
 
 3. Validate the answers:
    - At least **two** subagents are required for cross-review. If only one is selected, ask again.
    - If a model does not support the chosen effort level, use the nearest level it supports and tell the user.
-4. Confirm the panel in one line, for example: `Panel: gpt-6.2-astra (high), claude-fable-5-2 (high), gemini-4-neon (high)`.
+4. Confirm the panel in one line, for example: `Panel: gpt-6.3-astra (high), claude-fable-5-2 (high), gemini-4-neon (high)`.
 
 If T3 Code delegation (`delegate_task`) is not available, tell the user and stop. Do not switch to other models or tools without asking.
 

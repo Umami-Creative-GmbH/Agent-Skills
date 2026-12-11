@@ -20,7 +20,7 @@ Configure the panel once per implementation session before the first review. Reu
 
 1. Call `orchestrator_capabilities` to discover available child providers, model IDs, reasoning options, and permission modes. Use the actual provider-specific option IDs and values in `target.options`.
 2. Ask both questions in one call using the available interactive question tool:
-   - **Subagents** (multi-select). Offer GPT-6.2 Astra, the Google model recommended in the selected mode, and Claude Opus 5.5. Recommend Astra and the mode's Google model as the default pair. Allow the user to specify another catalog model. If the tool supports only one selection per question, offer the default pair and an available pair that includes Opus as presets, and accept a custom list in free text.
+   - **Subagents** (multi-select). Offer GPT-6.3 Astra, the Google model recommended in the selected mode, and Claude Opus 5.5. Recommend Astra and the mode's Google model as the default pair. Allow the user to specify another catalog model. If the tool supports only one selection per question, offer the default pair and an available pair that includes Opus as presets, and accept a custom list in free text.
    - **Effort** (single-select). Recommend **medium** and show other supported options such as high, xhigh, or max. Accept a per-model override in free text.
 3. Offer only models the catalog reports as available. If a preferred model is missing, identify it and offer any available same-provider alternatives for explicit selection. If a selected model lacks the requested effort, ask the user to choose one of its supported levels. Confirm the selected models and efforts before dispatching. Use at least two reviewers.
 
