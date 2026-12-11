@@ -1,6 +1,6 @@
 ---
 name: multi-agent-planning
-description: Orchestrates a discovery and grilling session in which several subagents (chosen by the user, at a user-chosen effort level) independently investigate, propose, cross-review and score each other's recommendations until they reach a justified consensus of at least 94/100 in every relevant category. Use before significant architectural recommendations or implementation planning, or when the user asks for multi-agent consensus, a grilling session, or a cross-reviewed recommendation in T3 Code.
+description: Orchestrates a discovery and grilling session in which several subagents (chosen by the user, at a user-chosen effort level) independently investigate, propose, cross-review and score each other's recommendations until they reach a justified consensus of at least 94/100 in every relevant category. Use before significant architectural recommendations or implementation planning, or when the user asks for multi-agent consensus, a grilling session, or a cross-reviewed recommendation in T3 Code. Also works inside Matt Pocock's wayfinder skill, adding panel consensus to charting the map and resolving its decision tickets.
 ---
 
 # Multi-Agent Planning
@@ -9,9 +9,13 @@ Act primarily as the **orchestrator** of the discovery and grilling session with
 
 The agents support the discovery process; they do not bypass it. Final product and architectural decisions stay with the user.
 
+## Working with wayfinder
+
+If the session runs the `wayfinder` skill (the user invoked `/wayfinder`, or is charting or working a `wayfinder:map`), load [Running the panel inside wayfinder](references/wayfinder.md) before Step 1. It says when to consult the panel, which tickets skip it, and which wayfinder rules override the steps below. Wayfinder still controls the session; the panel only feeds it.
+
 ## Step 1: Configure the panel (interactive)
 
-Do this once per session, before the first consultation. Ask again only if the user wants to change the panel.
+Do this once per session, before the first consultation. Ask again only if the user wants to change the panel. Inside wayfinder, offer a panel saved in the map's Notes as the recommended option.
 
 1. Call `orchestrator_capabilities` (load it with ToolSearch first if it is deferred) to see which providers, models and option values are available.
 2. Ask the user with T3 Code's interactive question tool (`AskUserQuestion`), both questions in **one call**:
